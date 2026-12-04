@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+-
 class Series {
     Series() {
         Scanner sc = new Scanner(System.in);
